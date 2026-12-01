@@ -20,8 +20,9 @@ htmlcov/
 packages/project/
 packages/.code2llm_cache/
 .idea/
-operator/
-workflows/
+/operator/
+/workflows/
+/.worktrees/
 !/.github/
 !/.github/workflows/
 !/.github/workflows/*.yml
