@@ -1,0 +1,31 @@
+DOCUMENT TELLMESH_URI2OPS_OPERATION_REGISTRY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 registry rules for tellmesh/uri2ops operation_registry"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE OPERATION_SCHEMES
+  KIND = "poa-process"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "schemes.*.operations"
+  ROOTS = ["uri2ops/operation_registry/registry.yaml"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION OPERATIONS_V1
+  SCHEMA = "wellmanifest.poa/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "uri2ops/operation_registry/generated/operations.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  SORT_BY = ["id"]
+END
+
+RULE REG-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+
+RULE REG-OP-001 TYPE REQUIRED
+WHEN ENTRY.ID != "" AND ENTRY.EFFECTS SUBSET ["read", "write"]
+DO INCLUDE TARGET = OPERATIONS_V1
