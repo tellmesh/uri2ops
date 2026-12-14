@@ -1,0 +1,22 @@
+# wellmanifest.registry/toon@1 projection=OPERATIONS_V1 schema=wellmanifest.poa/registry/v1
+entries[20]{id,uri,source_kind,effects}:
+  android.dump_ui,android://dump_ui,poa-process,read
+  android.screenshot,android://screenshot,poa-process,read
+  android.tap,android://tap,poa-process,write
+  assertion.check,assertion://check,poa-process,read
+  browser.capture_page,browser://capture_page,poa-process,read
+  browser.click,browser://click,poa-process,write
+  browser.extract_dom,browser://extract_dom,poa-process,read
+  browser.open,browser://open,poa-process,write
+  browser.screenshot,browser://screenshot,poa-process,read
+  device.read,device://read,poa-process,read
+  device.status,device://status,poa-process,read
+  device.write,device://write,poa-process,write
+  input.type,input://type,poa-process,write
+  pcwin.click,pcwin://click,poa-process,write
+  pcwin.focus,pcwin://focus,poa-process,write
+  robot.mission_start,robot://mission_start,poa-process,write
+  robot.move,robot://move,poa-process,write
+  robot.state,robot://state,poa-process,read
+  robot.stop,robot://stop,poa-process,write
+  screen.observe,screen://observe,poa-process,read

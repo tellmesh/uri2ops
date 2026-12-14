@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:db7410c79fd6b64e408cb504947b9430d143580fe0ec8b9a10f47694327a0cfc",
+  "entryCount": 20,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:8a2ac836b0c9abcf6fc88edf76d46f1992e9f01cf9469b6c5af7e48e86531c63",
+      "format": "toon@1",
+      "path": "uri2ops/operation_registry/generated/operations.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "OPERATIONS_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:675be3879b9be068fd7092b54fadcf789f3010224b7ada76e585384fa885bc13",
+  "source": "uri2ops/operation_registry/operations.registry.policy",
+  "specSha256": "sha256:181ee4d7f2050018555e9efdb46d89898ded0ad6eaeaf6164632f68eea6133c9",
+  "target": "uri2ops/operation_registry/generated/operations.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.poa/registry/v1"
+}

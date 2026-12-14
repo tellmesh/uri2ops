@@ -1,0 +1,294 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "android.dump_ui",
+      "kind": "query",
+      "name": "android.dump_ui",
+      "scheme": "android",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "android://dump_ui"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "android.screenshot",
+      "kind": "query",
+      "name": "android.screenshot",
+      "scheme": "android",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "android://screenshot"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "android.tap",
+      "kind": "command",
+      "name": "android.tap",
+      "scheme": "android",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "android://tap"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "assertion.check",
+      "kind": "query",
+      "name": "assertion.check",
+      "scheme": "assertion",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "assertion://check"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "browser.capture_page",
+      "kind": "query",
+      "name": "browser.capture_page",
+      "scheme": "browser",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "browser://capture_page"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "browser.click",
+      "kind": "command",
+      "name": "browser.click",
+      "scheme": "browser",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "browser://click"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "browser.extract_dom",
+      "kind": "query",
+      "name": "browser.extract_dom",
+      "scheme": "browser",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "browser://extract_dom"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "browser.open",
+      "kind": "command",
+      "name": "browser.open",
+      "scheme": "browser",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "browser://open"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "browser.screenshot",
+      "kind": "query",
+      "name": "browser.screenshot",
+      "scheme": "browser",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "browser://screenshot"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "device.read",
+      "kind": "query",
+      "name": "device.read",
+      "scheme": "device",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "device://read"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "device.status",
+      "kind": "query",
+      "name": "device.status",
+      "scheme": "device",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "device://status"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "device.write",
+      "kind": "command",
+      "name": "device.write",
+      "scheme": "device",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "device://write"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "input.type",
+      "kind": "command",
+      "name": "input.type",
+      "scheme": "input",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "input://type"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "pcwin.click",
+      "kind": "command",
+      "name": "pcwin.click",
+      "scheme": "pcwin",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "pcwin://click"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "pcwin.focus",
+      "kind": "command",
+      "name": "pcwin.focus",
+      "scheme": "pcwin",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "pcwin://focus"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "robot.mission_start",
+      "kind": "command",
+      "name": "robot.mission_start",
+      "scheme": "robot",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "robot://mission_start"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "robot.move",
+      "kind": "command",
+      "name": "robot.move",
+      "scheme": "robot",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "robot://move"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "robot.state",
+      "kind": "query",
+      "name": "robot.state",
+      "scheme": "robot",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "robot://state"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "write"
+      ],
+      "id": "robot.stop",
+      "kind": "command",
+      "name": "robot.stop",
+      "scheme": "robot",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "robot://stop"
+    },
+    {
+      "content_sha256": "sha256:7967c2364918fe4e048e514b1c6983d1b8a527ad1d6be1143a4a387b5d1ca7e7",
+      "effects": [
+        "read"
+      ],
+      "id": "screen.observe",
+      "kind": "query",
+      "name": "screen.observe",
+      "scheme": "screen",
+      "source_id": "OPERATION_SCHEMES",
+      "source_kind": "poa-process",
+      "source_path": "uri2ops/operation_registry/registry.yaml",
+      "uri": "screen://observe"
+    }
+  ],
+  "entry_count": 20,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "OPERATIONS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "uri2ops/operation_registry/operations.registry.policy",
+  "spec_sha256": "sha256:181ee4d7f2050018555e9efdb46d89898ded0ad6eaeaf6164632f68eea6133c9",
+  "target_schema": "wellmanifest.poa/registry/v1",
+  "ttl": null
+}
