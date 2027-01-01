@@ -1,9 +1,10 @@
 # uri2ops
 
+[Documentation](docs/README.md) · [Offline verification](docs/ANALYSIS/URI2OPS_OFFLINE_VERIFICATION.md) · [Error catalog](errors/README.md)
 
 ## AI Cost Tracking
 
-![PyPI](https://img.shields.io/badge/pypi-costs-blue) ![Version](https://img.shields.io/badge/version-0.5.12-blue) ![Python](https://img.shields.io/badge/python-3.9+-blue) ![License](https://img.shields.io/badge/license-Apache--2.0-green)
+![PyPI](https://img.shields.io/badge/pypi-costs-blue) ![Version](https://img.shields.io/badge/version-0.5.12-blue) ![Python](https://img.shields.io/badge/python-3.10+-blue) ![License](https://img.shields.io/badge/license-Apache--2.0-green)
 ![AI Cost](https://img.shields.io/badge/AI%20Cost-$0.15-orange) ![Human Time](https://img.shields.io/badge/Human%20Time-1.5h-blue) ![Model](https://img.shields.io/badge/Model-openrouter%2Fqwen%2Fqwen3--coder--next-lightgrey)
 
 - 🤖 **LLM usage:** $0.1501 (2 commits)
@@ -16,7 +17,7 @@ Generated on 2026-06-15 using [openrouter/qwen/qwen3-coder-next](https://openrou
 `uri2ops` is a standalone **URI Operation Registry + Operator Runtime** package extracted from the larger hypervisor architecture.
 
 Operator adapters live under ``agents/operators/*/adapters/``. The union registry
-in ``operation_registry/registry.yaml`` references those modules for CLI use.
+in `uri2ops/operation_registry/registry.yaml` references those modules for CLI use.
 
 ```txt
 nl2uri -> URI task/workflow graph
@@ -102,22 +103,20 @@ uri2ops registry list
 ## Directory map
 
 ```txt
-packages/uri2ops/
-  uri2ops/
-    operation_registry/
-    operator/
-    schemas/
-    server/
-  README.md
-  CHANGELOG.md
-  TODO.md
-contracts/proto/operator/
+uri2ops/
+  operation_registry/
+  operator/
+  schemas/
+  server/
+contracts/agents/
+docs/
+errors/
 examples/
   10_browser_operator/
+  12_android_operator/
+  13_pcwin_operator/
   16_nl2uri_operator_bridge/
-  12_android_operator/   -> tellmesh/examples (symlink)
-  13_pcwin_operator/     -> tellmesh/examples (symlink)
-  36_physical_ops/       -> tellmesh/examples (symlink)
+  36_physical_ops/
   run_all.sh
 tests/test_uri2ops_*.py
 ```
@@ -157,13 +156,13 @@ steps:
 
 ## Links
 
-- [URI Operation Registry](../../docs/URI_OPERATION_REGISTRY.md)
-- [Operator Runtime](../../docs/OPERATOR_RUNTIME.md)
-- [Security Policy](../../docs/OPERATOR_SECURITY.md)
-- [Example 10: Browser Operator](../../examples/10_browser_operator/README.md)
+- [URI Operation Registry](https://github.com/tellmesh/tellmesh/blob/9fb05a8ea5daa79800b91994dd3cde8d8167294b/docs/URI_OPERATION_REGISTRY.md)
+- [Operator Runtime](https://github.com/tellmesh/tellmesh/blob/9fb05a8ea5daa79800b91994dd3cde8d8167294b/docs/OPERATOR_RUNTIME.md)
+- [Security Policy](https://github.com/tellmesh/tellmesh/blob/9fb05a8ea5daa79800b91994dd3cde8d8167294b/docs/OPERATOR_SECURITY.md)
+- [Example 10: Browser Operator](examples/10_browser_operator/README.md)
 - [CHANGELOG](CHANGELOG.md)
 - [TODO](TODO.md)
-- Org status: [`../TODO_STATUS.md`](../TODO_STATUS.md)
+- [Open issues](https://github.com/tellmesh/uri2ops/issues)
 
 
 ## License
