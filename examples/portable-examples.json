@@ -3,11 +3,23 @@
   "commit": "9fb05a8ea5daa79800b91994dd3cde8d8167294b",
   "license": "Apache-2.0",
   "files": {
+    "examples/12_android_operator/ABOUT.md": {
+      "source": "examples/12_android_operator/ABOUT.md",
+      "mode": "100644",
+      "sha256": "7ad8b52940138d24dc70766d18725bd7f74ee5fc5b2bbe94ab9120521b3bfa0b",
+      "bytes": 1490
+    },
     "examples/12_android_operator/LICENSE": {
       "source": "LICENSE",
       "mode": "100644",
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "bytes": 11357
+    },
+    "examples/12_android_operator/README.md": {
+      "source": "examples/12_android_operator/README.md",
+      "mode": "100644",
+      "sha256": "b4b6a329c483c3445d49cd7a6a3d6a39916bc2edee86679a3851a6a48d85bba6",
+      "bytes": 820
     },
     "examples/12_android_operator/run.sh": {
       "source": "examples/12_android_operator/run.sh",
@@ -21,11 +33,23 @@
       "sha256": "f089cca7a3b048a188295a5ff20f9b484b4c36b4863c31847722f812544d6d4a",
       "bytes": 774
     },
+    "examples/13_pcwin_operator/ABOUT.md": {
+      "source": "examples/13_pcwin_operator/ABOUT.md",
+      "mode": "100644",
+      "sha256": "5ebba5cdc7fd7247a9b898cb87646a651639040214d500727087f7c65d9637df",
+      "bytes": 1438
+    },
     "examples/13_pcwin_operator/LICENSE": {
       "source": "LICENSE",
       "mode": "100644",
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "bytes": 11357
+    },
+    "examples/13_pcwin_operator/README.md": {
+      "source": "examples/13_pcwin_operator/README.md",
+      "mode": "100644",
+      "sha256": "9e1b0a4861348ccdf030cbaa49d23169857a7e2eb6c8b2125bc3ca8b1f7025a8",
+      "bytes": 840
     },
     "examples/13_pcwin_operator/run.sh": {
       "source": "examples/13_pcwin_operator/run.sh",
@@ -39,11 +63,23 @@
       "sha256": "df919a342a93477187731be35ff1c3bfa3cb2449c8e7e5fc5fb66b98f85efb6b",
       "bytes": 557
     },
+    "examples/36_physical_ops/ABOUT.md": {
+      "source": "examples/36_physical_ops/ABOUT.md",
+      "mode": "100644",
+      "sha256": "0edff7837cac532dcfe4ba5174a64ad0c094f90bb140666dca049d04c2c232df",
+      "bytes": 1565
+    },
     "examples/36_physical_ops/LICENSE": {
       "source": "LICENSE",
       "mode": "100644",
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "bytes": 11357
+    },
+    "examples/36_physical_ops/README.md": {
+      "source": "examples/36_physical_ops/README.md",
+      "mode": "100644",
+      "sha256": "dd41f3cb99bce13b087b728430433a3d693d8509f04a13478fb5870d9fae176e",
+      "bytes": 889
     },
     "examples/36_physical_ops/run.sh": {
       "source": "examples/36_physical_ops/run.sh",

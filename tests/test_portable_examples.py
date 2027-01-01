@@ -30,7 +30,7 @@ def test_exact_portable_inventory_and_origin():
     expected = {
         f"examples/{folder}/{file}"
         for folder, tasks in TASKS.items()
-        for file in ("LICENSE", "run.sh", *tasks)
+        for file in ("LICENSE", "ABOUT.md", "README.md", "run.sh", *tasks)
     }
     assert set(manifest["files"]) == expected
     for name in sorted(expected):
