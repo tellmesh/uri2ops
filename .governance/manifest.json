@@ -53,7 +53,10 @@
           "lib/**",
           "packages/**",
           "test/**",
-          "tests/**"
+          "tests/**",
+          "uri2ops/**",
+          "examples/**",
+          "config/runtime_environments.yaml"
         ]
       },
       "governance": {
@@ -99,7 +102,8 @@
           "compose*.yml",
           "compose*.yaml",
           "infra/**",
-          ".github/workflows/**"
+          ".github/workflows/**",
+          "tree.sh"
         ]
       },
       "integration": {
@@ -125,14 +129,17 @@
           "events/**",
           "error/**",
           "models/**",
-          "proto/**"
+          "proto/**",
+          "output/artifacts/operator/1781539093525_observe.json",
+          "output/artifacts/operator/1781539093527_type.json"
         ]
       },
       "interfaces": {
         "ownedPaths": [
           "api/**",
           "sdk/**",
-          "clients/**"
+          "clients/**",
+          "contracts/agents/**"
         ]
       }
     }
