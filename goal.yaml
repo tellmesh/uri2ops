@@ -22,6 +22,7 @@ versioning:
   files:
   - pyproject.toml:version
   - uri2ops/__init__.py:__version__
+  - VERSION
   bump_rules:
     patch: 10
     minor: 50
