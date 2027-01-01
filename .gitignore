@@ -247,3 +247,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Repository-local worktrees and operational state
+/.subactor/leases/
+/.subactor/sessions/
+/.subactor/recovery/
+/.subactor/receipts/
+/.subactor/cache/
+/.subactor/snapshots/
+
+# Explicit first-bootstrap payload leaves
+!/.cache

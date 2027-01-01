@@ -69,3 +69,11 @@ max_commits = 500
 
 # Cost thresholds for badge colors (USD)
 badge_color_thresholds = { low = 1.0, medium = 5.0, high = 10.0, critical = 50.0 }
+
+[tool.wellmanifest]
+standard = "0.20.192"
+revision = "b29554389ba633e16f59b988178a98a5dcc9c2ff"
+gate = "project/governance-check.sh"
+
+[tool.pytest.ini_options]
+addopts = "-p wellmanifest_governance"
