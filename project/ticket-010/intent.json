@@ -1,0 +1,31 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-010",
+  "summary": "Package the upstream mock example guides and verify provenance (PLF-44663)",
+  "workstream": "application",
+  "classification": {
+    "kind": "BUG",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-010/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "examples/12_android_operator/ABOUT.md",
+    "examples/12_android_operator/README.md",
+    "examples/13_pcwin_operator/ABOUT.md",
+    "examples/13_pcwin_operator/README.md",
+    "examples/36_physical_ops/ABOUT.md",
+    "examples/36_physical_ops/README.md",
+    "examples/portable-examples.json",
+    "tests/test_portable_examples.py"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null
+}
