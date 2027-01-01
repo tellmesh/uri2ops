@@ -1,0 +1,67 @@
+{
+  "repository": "https://github.com/tellmesh/tellmesh",
+  "commit": "9fb05a8ea5daa79800b91994dd3cde8d8167294b",
+  "license": "Apache-2.0",
+  "files": {
+    "examples/12_android_operator/LICENSE": {
+      "source": "LICENSE",
+      "mode": "100644",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357
+    },
+    "examples/12_android_operator/run.sh": {
+      "source": "examples/12_android_operator/run.sh",
+      "mode": "100755",
+      "sha256": "766fe7b3b9465750019fe3eb6b9b9e751eb1d7be546c18d6ed20dce39aa5b13b",
+      "bytes": 295
+    },
+    "examples/12_android_operator/task.android.yaml": {
+      "source": "examples/12_android_operator/task.android.yaml",
+      "mode": "100644",
+      "sha256": "f089cca7a3b048a188295a5ff20f9b484b4c36b4863c31847722f812544d6d4a",
+      "bytes": 774
+    },
+    "examples/13_pcwin_operator/LICENSE": {
+      "source": "LICENSE",
+      "mode": "100644",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357
+    },
+    "examples/13_pcwin_operator/run.sh": {
+      "source": "examples/13_pcwin_operator/run.sh",
+      "mode": "100755",
+      "sha256": "12e48e4f253a9fecb566d33270d175167df88a01e8dee2f1e00f4f6390ae968a",
+      "bytes": 291
+    },
+    "examples/13_pcwin_operator/task.pcwin.yaml": {
+      "source": "examples/13_pcwin_operator/task.pcwin.yaml",
+      "mode": "100644",
+      "sha256": "df919a342a93477187731be35ff1c3bfa3cb2449c8e7e5fc5fb66b98f85efb6b",
+      "bytes": 557
+    },
+    "examples/36_physical_ops/LICENSE": {
+      "source": "LICENSE",
+      "mode": "100644",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357
+    },
+    "examples/36_physical_ops/run.sh": {
+      "source": "examples/36_physical_ops/run.sh",
+      "mode": "100755",
+      "sha256": "85f60c555cf5b25c1704f7ff44cd365f3a8c90cd985ce6a5ea8436d6a743707b",
+      "bytes": 360
+    },
+    "examples/36_physical_ops/task.device.yaml": {
+      "source": "examples/36_physical_ops/task.device.yaml",
+      "mode": "100644",
+      "sha256": "81d213df87b99ed63c006ae3f2689bec3ca1d39840c11d6eb2563504322e98bb",
+      "bytes": 828
+    },
+    "examples/36_physical_ops/task.robot.yaml": {
+      "source": "examples/36_physical_ops/task.robot.yaml",
+      "mode": "100644",
+      "sha256": "f56f752b8c8a7fbf97c749608414dadf8e80fde6aaa61e60460c27f9210664cd",
+      "bytes": 743
+    }
+  }
+}

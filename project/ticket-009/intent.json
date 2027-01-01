@@ -1,0 +1,31 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-009",
+  "summary": "Package mock examples without escaping links (PLF-44612)",
+  "workstream": "application",
+  "classification": {
+    "kind": "BUG",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-009/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "examples/12_android_operator",
+    "examples/12_android_operator/**",
+    "examples/13_pcwin_operator",
+    "examples/13_pcwin_operator/**",
+    "examples/36_physical_ops",
+    "examples/36_physical_ops/**",
+    "examples/portable-examples.json",
+    "tests/test_portable_examples.py"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null
+}
