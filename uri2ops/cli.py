@@ -5,22 +5,41 @@ import json
 import sys
 from pathlib import Path
 
-import yaml
+from uri2ops import __version__, version_probe
 
-from uri2ops.operation_registry.loader import load_operation_registry
-from uri2ops.operation_registry.validator import validate_operation_registry
-from uri2ops.operator.graph_bridge import convert_graph_file, parse_operator_task, write_operator_task
-from uri2ops.operator.runner import plan_task, run_task
-from uri2ops.operator.task import load_task
-from uri2ops.operator.validator import validate_task_data, validate_task_file
-from uri2ops.remote_registry.loader import list_remote_sources, resolve_operation_registry
+
+def _warn_drift(report: version_probe.Report) -> None:
+    if report.issues:
+        print("uri2ops: " + ", ".join(report.issues), file=sys.stderr)
+
+
+class _VersionAction(argparse.Action):
+    def __call__(self, parser, namespace, values, option_string=None):
+        report = version_probe.probe()
+        print(f"uri2ops {__version__}")
+        print(f"source: {report.source or 'unavailable'} (commit {report.head or 'unavailable'})")
+        mode = {True: "editable", False: "standard", None: "unknown"}
+        print(f"installed: {report.installed or 'unavailable'} ({mode[report.editable]})")
+        wheel = report.wheel
+        if wheel is None:
+            print("built: unavailable")
+        else:
+            parity = ", ".join(wheel.issues) if wheel.issues else "modules match"
+            print(f"built: {wheel.name} ({wheel.size} bytes, mtime_ns={wheel.modified_ns}, {parity})")
+        _warn_drift(report)
+        parser.exit(1 if report.issues else 0)
 
 
 def _print(data) -> None:
+    import yaml
+
     print(yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
 
 
 def operations_cmd(args) -> int:
+    from uri2ops.operation_registry.validator import validate_operation_registry
+    from uri2ops.remote_registry.loader import resolve_operation_registry
+
     registry = resolve_operation_registry()
     if args.action == "list":
         _print({"operations": [spec.to_dict() for spec in registry.list()]})
@@ -40,6 +59,9 @@ def operations_cmd(args) -> int:
 
 
 def registry_cmd(args) -> int:
+    from uri2ops.operation_registry.validator import validate_operation_registry
+    from uri2ops.remote_registry.loader import list_remote_sources, resolve_operation_registry
+
     if args.action == "list":
         _print({"sources": list_remote_sources()})
         return 0
@@ -55,6 +77,8 @@ def registry_cmd(args) -> int:
 
 
 def validate_cmd(args) -> int:
+    from uri2ops.operator.validator import validate_task_file
+
     errors = validate_task_file(args.path)
     if errors:
         _print({"ok": False, "errors": errors})
@@ -64,12 +88,18 @@ def validate_cmd(args) -> int:
 
 
 def plan_cmd(args) -> int:
+    from uri2ops.operator.runner import plan_task
+    from uri2ops.operator.task import load_task
+
     task = load_task(args.path)
     _print({"task": task.id, "plan": plan_task(task)})
     return 0
 
 
 def run_cmd(args) -> int:
+    from uri2ops.operator.runner import run_task
+    from uri2ops.operator.task import load_task
+
     task = load_task(args.path)
     result = run_task(task, dry_run=args.dry_run, approve=args.approve, adapter=args.adapter)
     _print(result.to_dict())
@@ -77,6 +107,9 @@ def run_cmd(args) -> int:
 
 
 def import_graph_cmd(args) -> int:
+    from uri2ops.operator.graph_bridge import convert_graph_file, parse_operator_task, write_operator_task
+    from uri2ops.operator.validator import validate_task_data
+
     payload, warnings = convert_graph_file(args.path)
     body = {key: value for key, value in payload.items() if key in {"task", "steps"}}
     if args.validate:
@@ -96,6 +129,8 @@ def import_graph_cmd(args) -> int:
             emitted["warnings"] = warnings
         _print(emitted)
     if args.run:
+        from uri2ops.operator.runner import run_task
+
         task = parse_operator_task(payload)
         result = run_task(task, dry_run=args.dry_run, approve=args.approve, adapter=args.adapter)
         _print(result.to_dict())
@@ -176,6 +211,8 @@ def mcp_call_cmd(args) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="uri2ops")
+    parser.add_argument("--version", nargs=0, action=_VersionAction,
+                        help="Show local source, installation and wheel parity, then exit")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     ops = sub.add_parser("operations")
@@ -259,6 +296,7 @@ def main(argv: list[str] | None = None) -> int:
     call.set_defaults(func=mcp_call_cmd)
 
     args = parser.parse_args(argv)
+    _warn_drift(version_probe.probe(include_head=False))
     return args.func(args)
 
 
